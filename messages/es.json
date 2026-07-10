@@ -1,0 +1,68 @@
+{
+  "chat": {
+    "bullet1": "Respuestas instantáneas impulsadas por coincidencia inteligente de palabras clave",
+    "bullet2": "Funciona sin conexión—no requiere internet",
+    "bullet3": "Tus conversaciones permanecen privadas en tu dispositivo",
+    "greeting": "¡Hola! Soy Aria. ¿Cómo puedo ayudarte hoy?",
+    "label": "Chatear con Aria",
+    "link": "Comenzar a chatear",
+    "online": "En línea",
+    "placeholder": "Escribe tu mensaje…",
+    "subtitle": "Obtén respuestas instantáneas sin salir de tu navegador.",
+    "title": "Conoce a Aria"
+  },
+  "features": {
+    "item1": {
+      "desc": "Impulsado por coincidencia inteligente de palabras clave que entiende tu intención y responde en tiempo real.",
+      "title": "Respuestas Inteligentes"
+    },
+    "item2": {
+      "desc": "Todo se ejecuta en tu navegador—sin servidores, sin retrasos, sin recopilación de datos.",
+      "title": "100% del Lado del Cliente"
+    },
+    "item3": {
+      "desc": "Las opciones de respuesta rápida te permiten llegar a respuestas más rápido sin escribir.",
+      "title": "Respuestas Rápidas"
+    },
+    "item4": {
+      "desc": "Las animaciones suaves y una interfaz pulida hacen que cada interacción se sienta natural.",
+      "title": "Interfaz Hermosa"
+    },
+    "item5": {
+      "desc": "Tus chats nunca salen de tu dispositivo. Privacidad total, control total.",
+      "title": "Privacidad Primero"
+    },
+    "label": "Por Qué Aria",
+    "stat1_label": "Tiempo de Respuesta",
+    "stat1_value": "Instantáneo",
+    "stat2_label": "Datos Almacenados",
+    "stat2_value": "Cero",
+    "stat3_label": "Configuración Requerida",
+    "stat3_value": "Ninguna",
+    "subtitle": "Construido para velocidad, privacidad y simplicidad.",
+    "title": "Características Poderosas"
+  },
+  "hero": {
+    "badge": "Sin Backend. Sin API. Pura Magia del Navegador.",
+    "cta_primary": "Chatear con Aria Ahora",
+    "cta_secondary": "Más Información",
+    "demo_message_aria": "Soy Aria, tu asistente de IA. ¡Pregúntame cualquier cosa!",
+    "demo_message_aria2": "Me ejecuto completamente en tu navegador—no se necesitan servidores.",
+    "demo_message_user": "¿Con qué puedes ayudarme?",
+    "demo_typing": "Aria está escribiendo…",
+    "headline1": "Conoce a Aria.",
+    "headline2": "Tu asistente de IA",
+    "headline3": "que vive en tu navegador.",
+    "social_proof": "Confiado por desarrolladores y defensores de la privacidad en todo el mundo.",
+    "subtext": "Respuestas instantáneas e inteligentes. Sin backend. Sin llamadas API. Sin recopilación de datos. Solo IA pura basada en navegador."
+  },
+  "testimonials": {
+    "label": "Lo que la Gente Dice",
+    "stat1": "99% de disponibilidad",
+    "stat2": "Latencia cero",
+    "stat3": "100% privado",
+    "stat4": "Siempre gratis",
+    "subtitle": "Únete a miles de usuarios que utilizan Aria para conversaciones más inteligentes.",
+    "title": "Amado por los Usuarios"
+  }
+}

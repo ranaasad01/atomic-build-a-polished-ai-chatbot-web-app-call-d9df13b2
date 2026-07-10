@@ -1,0 +1,68 @@
+{
+  "chat": {
+    "bullet1": "Instant replies powered by smart keyword matching",
+    "bullet2": "Works offline—no internet required",
+    "bullet3": "Your conversations stay private on your device",
+    "greeting": "Hi there! I'm Aria. How can I help you today?",
+    "label": "Chat with Aria",
+    "link": "Start chatting",
+    "online": "Online",
+    "placeholder": "Type your message…",
+    "subtitle": "Get instant answers without leaving your browser.",
+    "title": "Meet Aria"
+  },
+  "features": {
+    "item1": {
+      "desc": "Powered by intelligent keyword matching that understands your intent and responds in real time.",
+      "title": "Smart Responses"
+    },
+    "item2": {
+      "desc": "Everything runs in your browser—no servers, no delays, no data collection.",
+      "title": "100% Client-Side"
+    },
+    "item3": {
+      "desc": "Quick-reply chips let you jump to answers faster without typing.",
+      "title": "Quick Replies"
+    },
+    "item4": {
+      "desc": "Smooth animations and a polished interface make every interaction feel natural.",
+      "title": "Beautiful UI"
+    },
+    "item5": {
+      "desc": "Your chats never leave your device. Complete privacy, complete control.",
+      "title": "Privacy First"
+    },
+    "label": "Why Aria",
+    "stat1_label": "Response Time",
+    "stat1_value": "Instant",
+    "stat2_label": "Data Stored",
+    "stat2_value": "Zero",
+    "stat3_label": "Setup Required",
+    "stat3_value": "None",
+    "subtitle": "Built for speed, privacy, and simplicity.",
+    "title": "Powerful Features"
+  },
+  "hero": {
+    "badge": "No Backend. No API. Pure Browser Magic.",
+    "cta_primary": "Chat with Aria Now",
+    "cta_secondary": "Learn More",
+    "demo_message_aria": "I'm Aria, your AI assistant. Ask me anything!",
+    "demo_message_aria2": "I run entirely in your browser—no servers needed.",
+    "demo_message_user": "What can you help me with?",
+    "demo_typing": "Aria is typing…",
+    "headline1": "Meet Aria.",
+    "headline2": "Your AI assistant",
+    "headline3": "that lives in your browser.",
+    "social_proof": "Trusted by developers and privacy advocates worldwide.",
+    "subtext": "Instant, intelligent replies. No backend. No API calls. No data collection. Just pure browser-based AI."
+  },
+  "testimonials": {
+    "label": "What People Say",
+    "stat1": "98% uptime",
+    "stat2": "Zero latency",
+    "stat3": "100% private",
+    "stat4": "Always free",
+    "subtitle": "Join thousands using Aria for smarter conversations.",
+    "title": "Loved by Users"
+  }
+}
