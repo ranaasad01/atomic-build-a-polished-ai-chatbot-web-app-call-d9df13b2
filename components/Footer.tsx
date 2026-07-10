@@ -5,10 +5,17 @@ import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { navLinks, brand } from "@/lib/data";
 import { Sparkles, Code2 as Github, MessageCircle as Twitter, Briefcase as Linkedin } from 'lucide-react';
-import { fadeInUp, fadeInUp as fadeIn, staggerContainer } from "@/lib/motion";
+import { fadeInUp, staggerContainer } from "@/lib/motion";
 
 export default function Footer() {
   const pathname = usePathname();
+
+  function resolveHref(href: string): string {
+    if (href.startsWith("#")) {
+      return pathname === "/" ? href : "/" + href;
+    }
+    return href;
+  }
 
   function handleAnchorClick(
     e: React.MouseEvent<HTMLAnchorElement>,
@@ -21,17 +28,16 @@ export default function Footer() {
     }
   }
 
-  function resolveHref(href: string): string {
-    if (href.startsWith("#")) {
-      return pathname === "/" ? href : "/" + href;
-    }
-    return href;
-  }
-
   const socials = [
     { icon: Github, label: "GitHub", href: "#" },
     { icon: Twitter, label: "Twitter", href: "#" },
     { icon: Linkedin, label: "LinkedIn", href: "#" },
+  ];
+
+  const legal = [
+    { label: "Privacy Policy", href: "#" },
+    { label: "Terms of Service", href: "#" },
+    { label: "Cookie Policy", href: "#" },
   ];
 
   return (
@@ -101,37 +107,29 @@ export default function Footer() {
               Legal
             </h3>
             <ul className="flex flex-col gap-2">
-              {["Privacy Policy", "Terms of Service", "Cookie Policy"].map(
-                (item) => (
-                  <li key={item}>
-                    <a
-                      href="#"
-                      className="text-sm text-slate-400 hover:text-white transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded"
-                    >
-                      {item}
-                    </a>
-                  </li>
-                )
-              )}
+              {legal.map((item) => (
+                <li key={item.label}>
+                  <a
+                    href={item.href}
+                    className="text-sm text-slate-400 hover:text-white transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded"
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
             </ul>
           </motion.div>
         </motion.div>
 
-        <motion.div
-          variants={fadeIn}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          className="mt-10 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4"
-        >
+        {/* Bottom bar */}
+        <div className="mt-12 pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-slate-600">
-            &copy; {new Date().getFullYear()} {brand.name}. All rights
-            reserved.
+            &copy; {new Date().getFullYear()} {brand.name}. All rights reserved.
           </p>
           <p className="text-xs text-slate-600">
-            Built with care. No data leaves your browser.
+            Built with care &mdash; no backend required.
           </p>
-        </motion.div>
+        </div>
       </div>
     </footer>
   );

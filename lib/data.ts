@@ -11,9 +11,10 @@ export interface BrandConstants {
 
 export const navLinks: NavLink[] = [
   { label: "Home", href: "/" },
-  { label: "Features", href: "#features" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
+  { label: "Features", href: "/features" },
+  { label: "About", href: "/about" },
+  { label: "Changelog", href: "/changelog" },
+  { label: "Settings", href: "/settings" },
 ];
 
 export const navCTA = {
